@@ -27,6 +27,7 @@
       tags: ['bestseller', 'deal'],
       rating: 4.9, reviews: 214, order: 1,
       image: 'assets/img/pack-quan-gold-12.png',
+      fallback: 'assets/img/quan-gold-12.png',
       notes: ['Đậm vị cà phê', 'Thơm nồng', 'Ngọt vừa'],
       desc: 'Vị cà phê sữa đá đậm đà, hậu vị êm và thơm nồng từ 100% Robusta & Arabica tuyển chọn. Công thức 3in1 tiện lợi — pha ly nào chuẩn ly đó, đậm chất “cà phê quán”.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan (Robusta & Arabica), maltodextrin, chất ổn định. Có chứa sữa.',
@@ -45,6 +46,7 @@
       tags: ['bestseller', 'deal'],
       rating: 4.9, reviews: 168, order: 2,
       image: 'assets/img/pack-quan-gold-18.png',
+      fallback: 'assets/img/quan-gold-18.png',
       notes: ['Tiện lợi', 'Đậm đà', 'Pha đá'],
       desc: 'Túi 18 gói tiết kiệm cho cả gia đình. Giữ trọn vị cà phê sữa đá đậm đà, thơm nồng của Quán Gold — mở ra là thấy hương quán cà phê quen thuộc.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan (Robusta & Arabica), maltodextrin, chất ổn định. Có chứa sữa.',
@@ -63,6 +65,7 @@
       tags: ['bestseller', 'deal'],
       rating: 4.8, reviews: 132, order: 3,
       image: 'assets/img/pack-quan-gold-36.png',
+      fallback: 'assets/img/quan-gold-36.png',
       notes: ['Gia đình', 'Tiết kiệm', 'Đậm vị'],
       desc: 'Phiên bản túi lớn 36 gói dành cho gia đình, văn phòng hoặc đặt sẵn cho những ngày Tết đông khách. Một túi, đủ vị cho cả mùa xuân.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan (Robusta & Arabica), maltodextrin, chất ổn định. Có chứa sữa.',
@@ -81,6 +84,7 @@
       tags: ['bestseller', 'deal'],
       rating: 4.8, reviews: 186, order: 4,
       image: 'assets/img/pack-cop28-18.png',
+      fallback: 'assets/img/cop28-18.png',
       notes: ['Đậm sánh', 'Thơm cà phê', 'Dễ pha'],
       desc: 'Đậm sánh đúng điệu cà phê sữa Việt. COP28 3in1 cân bằng vị đậm của cà phê và độ ngọt êm của sữa — lựa chọn quen thuộc cho mỗi sáng.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan, maltodextrin, chất ổn định. Có chứa sữa.',
@@ -99,6 +103,7 @@
       tags: ['deal'],
       rating: 4.7, reviews: 94, order: 5,
       image: 'assets/img/pack-cop28-20.png',
+      fallback: 'assets/img/cop28-20.png',
       notes: ['Tiện lợi', 'Đậm sánh'],
       desc: 'Túi 20 gói gọn nhẹ, dễ mang theo về quê ăn Tết hoặc để sẵn ở văn phòng. Vị cà phê sữa đậm sánh, pha nhanh trong 1 phút.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan, maltodextrin, chất ổn định. Có chứa sữa.',
@@ -117,6 +122,7 @@
       tags: ['deal'],
       rating: 4.8, reviews: 117, order: 6,
       image: 'assets/img/pack-cop28-21.png',
+      fallback: 'assets/img/cop28-21.png',
       notes: ['Đậm sánh', 'Hộp quà', 'Dễ pha'],
       desc: 'Hộp 21 gói với thiết kế xanh đỏ nổi bật — vừa đủ cho một tuần cà phê, vừa đẹp để bày biện hoặc gửi tặng. Vị đậm sánh đặc trưng COP28.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan, maltodextrin, chất ổn định. Có chứa sữa.',
@@ -135,6 +141,7 @@
       tags: ['deal'],
       rating: 4.8, reviews: 76, order: 7,
       image: 'assets/img/pack-cop28-50.png',
+      fallback: 'assets/img/cop28-50.png',
       notes: ['Tiết kiệm', 'Văn phòng', 'Đậm sánh'],
       desc: 'Túi 50 gói — lựa chọn tiết kiệm cho gia đình đông người, quán nhỏ hoặc phòng trà văn phòng. Mỗi ngày một ly COP28, đậm sánh như quán quen.',
       ingredients: 'Đường, kem bột (sữa), cà phê hòa tan, maltodextrin, chất ổn định. Có chứa sữa.',
@@ -153,6 +160,7 @@
       tags: ['new', 'vegan'],
       rating: 4.9, reviews: 89, order: 8,
       image: 'assets/img/pack-legacy-matcha.png',
+      fallback: 'assets/img/legacy-matcha.png',
       notes: ['Thuần chay', 'Thơm dịu', 'Trà xanh'],
       desc: 'Matcha hòa tan thơm dịu, hậu vị thanh mát, thuần chay 100%. Sắc xanh non của mùa xuân trong từng gói — nhẹ nhàng để bắt đầu một ngày Tết an yên.',
       ingredients: 'Đường, bột matcha, kem bột thực vật, maltodextrin, chất ổn định. Thuần chay 100%.',
@@ -171,6 +179,7 @@
       tags: ['new', 'vegan'],
       rating: 4.8, reviews: 102, order: 9,
       image: 'assets/img/pack-legacy-cacao.png',
+      fallback: 'assets/img/legacy-cacao.png',
       notes: ['Thuần chay', 'Ngọt êm', 'Cacao đậm'],
       desc: 'Cacao Milk hòa tan với vị cacao đậm, ngọt êm và thơm béo từ nguyên liệu thực vật. Món uống ấm áp cho những ngày Tết sum vầy — dùng được cho cả người ăn chay.',
       ingredients: 'Đường, bột cacao, kem bột thực vật, maltodextrin, chất ổn định. Thuần chay 100%.',
@@ -189,6 +198,7 @@
       tags: ['bestseller', 'deal'],
       rating: 5, reviews: 86, order: 0,
       image: 'assets/img/pack-quan-gold-18.png',
+      fallback: 'assets/img/quan-gold-18.png',
       isGift: true,
       notes: ['Quán Gold 18 gói', 'Matcha Legacy', 'Cacao Legacy', '10 lì xì'],
       desc: 'Hộp quà Thịnh Vượng 2027 gồm Café Quán Gold 3in1 túi 18 gói, Matcha Legacy hộp 12 gói, Cacao Milk Legacy hộp 12 gói, bộ 10 phong bao lì xì Bảo Minh và thiệp chúc Tết. Thiết kế đỏ son — dấu triện vàng, cành mai nở rộ, chuẩn nhận diện Tết 2027.',
@@ -236,6 +246,7 @@
       .join('');
 
   const saveAmount = (p) => (p.oldPrice ? p.oldPrice - p.price : 0);
+  const fallbackAttr = (p) => (p.fallback ? ` onerror="this.onerror=null;this.src='${p.fallback}'"` : '');
 
   const toast = (message, type = 'success', duration = 3800) => {
     const stack = $('#toastStack');
@@ -436,7 +447,7 @@
               data-wish="${p.id}" aria-label="Yêu thích ${p.name} ${p.sub}" aria-pressed="${wishlist.has(p.id)}">
               <svg class="i"><use href="#i-heart"/></svg>
             </button>
-            <img src="${p.image}" alt="${p.name} — ${p.sub} (${p.spec})" style="--zoom:${p.zoom || 1}" loading="lazy" decoding="async">
+            <img src="${p.image}" alt="${p.name} — ${p.sub} (${p.spec})" style="--zoom:${p.zoom || 1}"${fallbackAttr(p)} loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">
             <button class="quick-btn" type="button" data-detail="${p.id}">
               <svg class="i"><use href="#i-search"/></svg> Xem chi tiết
             </button>
@@ -671,7 +682,7 @@
       cartEls.items.innerHTML = entries
         .map(({ id, qty, p }) => `
           <div class="cart-item" data-cart-id="${id}">
-            <div class="cart-item-img"><img src="${p.image}" alt="${p.name}" style="--zoom:${p.zoom || 1}" loading="lazy"></div>
+            <div class="cart-item-img"><img src="${p.image}" alt="${p.name}" style="--zoom:${p.zoom || 1}"${fallbackAttr(p)} loading="lazy"></div>
             <div>
               <p class="cart-item-name">${p.name}</p>
               <p class="cart-item-spec">${p.spec}</p>
@@ -907,7 +918,7 @@
         <div class="related-row">
           ${rel.map((r) => `
             <button class="related-card" type="button" data-related="${r.id}">
-              <img src="${r.image}" alt="${r.name}" style="--zoom:${r.zoom || 1}" loading="lazy">
+              <img src="${r.image}" alt="${r.name}" style="--zoom:${r.zoom || 1}"${fallbackAttr(r)} loading="lazy">
               <span>${r.name}<br>${r.sub}</span>
               <strong>${money(r.price)}₫</strong>
             </button>`).join('')}
@@ -921,7 +932,7 @@
       <div class="modal-grid">
         <div class="modal-media">
           <div class="modal-media-badges">${badgesHTML(p, 3)}</div>
-          <img src="${p.image}" alt="${p.name} — ${p.sub}" style="--zoom:${p.zoom || 1}">
+          <img src="${p.image}" alt="${p.name} — ${p.sub}" style="--zoom:${p.zoom || 1}"${fallbackAttr(p)}>
           <div class="modal-media-foot">
             <span><svg class="i"><use href="#i-shield"/></svg> Chính hãng</span>
             <span><svg class="i"><use href="#i-truck"/></svg> Giao 2–4 ngày</span>
@@ -990,7 +1001,7 @@
       <div class="modal-grid">
         <div class="modal-media">
           <div class="modal-media-badges">${badgesHTML(p, 3)}</div>
-          <img src="${p.image}" alt="${p.name}" style="--zoom:${p.zoom || 1}">
+          <img src="${p.image}" alt="${p.name}" style="--zoom:${p.zoom || 1}"${fallbackAttr(p)}>
           <div class="modal-media-foot">
             <span><svg class="i"><use href="#i-gift"/></svg> Hộp quà Tết</span>
             <span><svg class="i"><use href="#i-shield"/></svg> Đóng gói chuẩn</span>
@@ -1356,7 +1367,7 @@
       el.style.setProperty('--depth', el.dataset.depth || '10');
     });
   }
-  if (hero && stage && finePointer && !reduceMotion) {
+  if (stage && finePointer && !reduceMotion) {
     let raf = 0;
     let mx = 0;
     let my = 0;
@@ -1365,13 +1376,13 @@
       stage.style.setProperty('--my', my.toFixed(3));
       raf = 0;
     };
-    hero.addEventListener('pointermove', (e) => {
-      const r = hero.getBoundingClientRect();
+    stage.addEventListener('pointermove', (e) => {
+      const r = stage.getBoundingClientRect();
       mx = ((e.clientX - r.left) / r.width - 0.5) * 2;
       my = ((e.clientY - r.top) / r.height - 0.5) * 2;
       if (!raf) raf = requestAnimationFrame(apply);
     }, { passive: true });
-    hero.addEventListener('pointerleave', () => {
+    stage.addEventListener('pointerleave', () => {
       mx = 0;
       my = 0;
       apply();

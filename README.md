@@ -23,6 +23,9 @@ assets/
   css/styles.css
   js/app.js          # dữ liệu sản phẩm, bộ lọc, modal, giỏ hàng, petals, 3D
   img/               # logo, bao bì sản phẩm, chứng nhận, hoa mai, lì xì
+fonts/
+  SVN-Gumley.otf                 # “Khởi đầu từ” ở hero
+  SVN-Supercell Magic.otf        # “CHẤT LƯỢNG” ở hero
 images/              # ảnh gốc do khách hàng cung cấp
 ```
 
@@ -32,6 +35,6 @@ Bản `pack-*` đã cắt viền trong suốt để bao bì hiển thị lớn, 
 ## Chạy & kiểm tra
 
 Mở trực tiếp `index.html`, hoặc dùng Live Server / `python -m http.server`.
-Font Google Fonts (Playfair Display + Be Vietnam Pro) cần internet; nếu offline trang tự fallback về font hệ thống.
+Font hero dùng file local trong `fonts/`; các tiêu đề còn lại dùng Google Fonts (Playfair Display + Be Vietnam Pro). Nếu offline, trang tự fallback về font hệ thống.
 
 > Đây là bản demo giao diện: thanh toán, gửi form và giỏ hàng chưa kết nối backend.
